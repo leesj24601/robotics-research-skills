@@ -1,0 +1,138 @@
+{
+  "chart_type": "grouped_bar",
+  "figure": {
+    "width_inches": 20.48,
+    "height_inches": 11.88,
+    "base_dpi": 100,
+    "delivery_dpi": 200,
+    "background": "white",
+    "preview_pixels": [
+      2048,
+      1188
+    ],
+    "delivery_pixels": [
+      4096,
+      2376
+    ]
+  },
+  "fonts": {
+    "regular": "assets/fonts/noto-sans-kr/NotoSansKR-Regular.otf",
+    "bold": "assets/fonts/noto-sans-kr/NotoSansKR-Bold.otf",
+    "rendered_family": "Noto Sans KR",
+    "svg_fonttype": "none"
+  },
+  "colors": {
+    "navy": "#202C3B",
+    "muted": "#6B788B",
+    "blue": "#497FAD",
+    "gray": "#A6AFBC",
+    "grid": "#E2E7ED",
+    "baseline": "#ACB6C3"
+  },
+  "axes": {
+    "rect": [
+      0.108,
+      0.23,
+      0.847,
+      0.51
+    ],
+    "x_min": 0.55,
+    "x_right_padding": 0.5,
+    "y_min": 0,
+    "y_max": 100,
+    "y_ticks": [
+      0,
+      25,
+      50,
+      75,
+      100
+    ],
+    "grid_linewidth_pt": 1.25,
+    "baseline_linewidth_pt": 1.65,
+    "y_tick_pad_pt": 22,
+    "x_tick_pad_pt": 23,
+    "y_tick_size_pt": 25,
+    "x_tick_size_pt": 28
+  },
+  "footer_hidden": {
+    "axes_bottom": 0.12,
+    "x_axis_label_y": 0.035
+  },
+  "title": {
+    "xy": [
+      0.048,
+      0.945
+    ],
+    "size_pt": 43
+  },
+  "subtitle": {
+    "xy": [
+      0.048,
+      0.855
+    ],
+    "size_pt": 25
+  },
+  "bars": {
+    "width": 0.29,
+    "group_center_step": 1,
+    "offsets": [
+      -0.18,
+      0.18
+    ],
+    "within_group_edge_gap": 0.07,
+    "between_group_edge_gap": 0.35
+  },
+  "value_labels": {
+    "size_pt": 25,
+    "offset_y_pt": 13,
+    "bold": true
+  },
+  "legend": {
+    "anchor": [
+      0.953,
+      0.868
+    ],
+    "location": "upper right",
+    "size_pt": 24,
+    "ncol": 2,
+    "handlelength": 1.05,
+    "handletextpad": 0.6,
+    "columnspacing": 1.1,
+    "frame": false
+  },
+  "x_axis_label": {
+    "xy": [
+      0.5315,
+      0.138
+    ],
+    "size_pt": 22
+  },
+  "footer_1": {
+    "xy": [
+      0.048,
+      0.082
+    ],
+    "size_pt": 21
+  },
+  "footer_2": {
+    "xy": [
+      0.048,
+      0.039
+    ],
+    "size_pt": 19
+  },
+  "highlight": {
+    "default_enabled": false,
+    "half_width": 0.38,
+    "alpha": 0.065,
+    "label_y": 98,
+    "label_size_pt": 19
+  },
+  "notes": [
+    "모든 크기는 달리 표시하지 않으면 Matplotlib point 단위.",
+    "xy와 axes.rect는 figure 정규화 좌표; 원점은 왼쪽 아래.",
+    "단순 비교는 강조 없음. 선택·추천·강조 요청에서는 기준에 따라 정한 범주를 highlight로 명시.",
+    "2계열 그룹 막대가 기본. 사용자 요청 없이 선그래프로 변경하지 않음.",
+    "show_footer=false이면 footer_hidden 좌표로 하단 예약 공간을 줄이고 축 상단을 유지한 채 그래프 영역을 확대. 캔버스 크기는 유지."
+  ]
+}

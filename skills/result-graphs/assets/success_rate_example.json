@@ -1,0 +1,47 @@
+{
+  "kind": "bar",
+  "title": "강화학습 태스크별 성공률",
+  "x": [
+    "Task A",
+    "Task B",
+    "Task C",
+    "Task D",
+    "Task E",
+    "Task F"
+  ],
+  "unit": "%",
+  "decimals": 1,
+  "show_footer": false,
+  "series": [
+    {
+      "name": "seed 0",
+      "values": [
+        84.2,
+        68.5,
+        92.7,
+        76.4,
+        61.3,
+        87.6
+      ]
+    },
+    {
+      "name": "seed 1",
+      "values": [
+        86.8,
+        72.1,
+        90.5,
+        80.2,
+        65.9,
+        89.4
+      ]
+    }
+  ],
+  "source": "README 예시용 가상 데이터",
+  "value_label_size": 22,
+  "highlight": {
+    "category": "Task C",
+    "label": "최고 성공률",
+    "reason": "Task C는 seed 0(92.7%)과 seed 1(90.5%)에서 모두 성공률이 가장 높음",
+    "label_y": 112
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "신경망 구조 SVG"
+  short_description: "모델 구조와 디자인 레퍼런스를 반영한 편집 가능한 신경망 SVG 제작"
+  default_prompt: "$network-architecture-svg 스킬로 실제 논문 Figure 레퍼런스를 참고해 주요 모듈·입출력 차원·연결 흐름이 읽히는 논문형 전체도 한 장을 만들어줘. 생성 소스와 실제 표시 폭에서의 렌더링 검증 결과도 남겨줘."

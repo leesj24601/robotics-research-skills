@@ -1,0 +1,8 @@
+# Python 3.10–3.12; dependencies for the plotting and SVG validation helpers.
+numpy==1.26.4
+matplotlib==3.10.3
+playwright==1.58.0
+
+# Optional: only the example model (cnn_attention_classifier.py) and its test use PyTorch.
+# Install a CPU build to keep it small: https://pytorch.org/get-started/locally/
+# torch>=2.0

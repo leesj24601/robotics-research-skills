@@ -1,0 +1,4 @@
+interface:
+  display_name: "Occupancy Place Segmentation"
+  short_description: "Generate pixel-exact place_id masks from occupancy maps."
+  default_prompt: "Create a pixel-exact place_id_mask from this occupancy map, preserving the source raster and deriving any overlay only from the mask."

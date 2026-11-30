@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/notofonts/noto-cjk",
+  "revision": "f8d157532fbfaeda587e826d4cd5b21a49186f7c",
+  "files": {
+    "NotoSansKR-Bold.otf": {
+      "font_path": "Sans/SubsetOTF/KR/NotoSansKR-Bold.otf",
+      "sha256": "5a6ceb287ed2fc6cfc6213144ebea68cbd94b20fc9eb873d8486493bf02d9bda"
+    },
+    "NotoSansKR-Regular.otf": {
+      "font_path": "Sans/SubsetOTF/KR/NotoSansKR-Regular.otf",
+      "sha256": "69975a0ac8472717870aefeab0a4d52739308d90856b9955313b2ad5e0148d68"
+    }
+  },
+  "license_path": "Sans/LICENSE",
+  "license": "OFL-1.1"
+}

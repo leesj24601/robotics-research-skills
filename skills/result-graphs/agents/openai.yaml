@@ -1,0 +1,4 @@
+interface:
+  display_name: "결과 그래프 시각화"
+  short_description: "회색·청색 결과 그래프와 선택·추천 설정의 배경 박스 강조"
+  default_prompt: "$result-graphs로 이 데이터를 chart-style-handoff의 그룹 막대 양식에 맞춰 시각화해 줘."
